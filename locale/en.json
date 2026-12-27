@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git Workbench",
+    "description": "A Git workbench for the current workspace. Inspect local changes, stage and unstage files, view side-by-side diffs, commit, switch or create branches, browse history, and recognize .github workflows, issue templates, PR templates and other GitHub configuration. When GitHub is unreachable, local Git and .github inspection keep working."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "@rq-feng/dsh-git-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Git workbench for DeepSeek Harness: repository status, staging, side-by-side diffs, commits, branches, history and local .github recognition.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "style.css",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": ["dsh", "dsh-plugin", "git", "git-workbench", "source-control", "github"],
+  "scripts": {
+    "build": "node scripts/build-css.mjs",
+    "check": "node --check index.js && node --check client.js && node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

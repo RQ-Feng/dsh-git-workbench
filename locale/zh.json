@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git 工作台",
+    "description": "为当前工作区提供 Git 工作台：查看本地改动、暂存与取消暂存、并排查看 diff、提交、切换或创建分支、浏览提交历史，并识别 .github 下的工作流、Issue 模板、PR 模板等配置。GitHub 在线服务不可用时，本地 Git 与 .github 功能照常工作。"
+  }
+}

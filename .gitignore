@@ -1,0 +1,23 @@
+# Dependencies and package output
+node_modules/
+coverage/
+*.tgz
+
+# Editors and operating systems
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment, credentials, and DSH plugin data — never commit
+.env
+.env.*
+!.env.example
+.dsh/
+plugin-data/
+github-panel.json
+*.pem
+*.key
+
+# Local plugin development links
+.dsh-plugins/

@@ -1,0 +1,3 @@
+- insert:
+    - id: rq-feng-git-workbench
+      name: '@rq-feng/dsh-git-workbench'
